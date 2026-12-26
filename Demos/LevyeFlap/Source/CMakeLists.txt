@@ -1,0 +1,8 @@
+# Additional game sources managed by Levye CLI.
+
+# LEVYE_GENERATED_SOURCES_BEGIN
+list(APPEND LEVYE_GAME_SOURCES
+    "${CMAKE_CURRENT_LIST_DIR}/Bird.cpp"
+    "${CMAKE_CURRENT_LIST_DIR}/PipeManager.cpp"
+)
+# LEVYE_GENERATED_SOURCES_END
