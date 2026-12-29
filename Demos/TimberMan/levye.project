@@ -1,0 +1,32 @@
+[project]
+name = "TimberMan"
+target = "TimberMan"
+template_version = 2
+
+[display]
+orientation = "landscape"
+logical_width = 1280
+logical_height = 720
+scale_mode = "fit"
+filter = "linear"
+target_fps = 60
+vsync = false
+fullscreen = false
+safe_area = "inset"
+
+[desktop]
+window_width = 1280
+window_height = 720
+resizable = true
+
+[paths]
+assets = "Assets"
+
+[platform]
+default = "desktop"
+
+[modules]
+serialization = false
+imgui = true
+animation = false
+physics = false

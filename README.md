@@ -24,6 +24,14 @@ A third-person 3D platformer used to demonstrate how multiple LevyeKit systems w
 
 The demo is intended to showcase the integration of **Animation + ImGui + Serialization**, rather than serve as a full game or editor.
 
+### TimberMan
+
+**Location:** [`Demos/TimberMan`](Demos/TimberMan)
+
+A desktop chopping arcade example for LevyeKit **v0.6.1**. It demonstrates action-based input, host-owned texture and shader assets, a timer and score, native hot reload, and an optional Dear ImGui debug panel.
+
+Chop left or right using A/D or the arrow keys. See the [demo README](Demos/TimberMan/README.md) for build instructions, controls and asset attribution. The default build runs without the optional font and audio files.
+
 ## Getting Started
 
 ### Requirements

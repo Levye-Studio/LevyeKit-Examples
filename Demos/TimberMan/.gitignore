@@ -1,0 +1,41 @@
+# LevyeKit build output
+Build/
+Targets/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Distribution packages
+Exports/
+
+# Production signing keys
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.idea/
+*.swp
+*.swo
+
+# Debugging
+*.dSYM/
+
+# Local backup/settings and optional non-distributed assets
+.levye-upgrade-backup/
+imgui.ini
+Assets/Fonts/
+Assets/Music/
+Assets/Sounds/
